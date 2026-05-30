@@ -1,0 +1,12 @@
+[
+  {"name": "Pechuga de pollo", "protein_per_serving": 31, "serving_label": "100 g"},
+  {"name": "Huevo", "protein_per_serving": 6, "serving_label": "1 unidad"},
+  {"name": "Atún en lata", "protein_per_serving": 26, "serving_label": "100 g"},
+  {"name": "Yogur griego", "protein_per_serving": 10, "serving_label": "100 g"},
+  {"name": "Lentejas cocidas", "protein_per_serving": 9, "serving_label": "100 g"},
+  {"name": "Queso cottage", "protein_per_serving": 11, "serving_label": "100 g"},
+  {"name": "Salmón", "protein_per_serving": 25, "serving_label": "100 g"},
+  {"name": "Proteína en polvo", "protein_per_serving": 24, "serving_label": "1 scoop"},
+  {"name": "Jamón cocido", "protein_per_serving": 18, "serving_label": "100 g"},
+  {"name": "Tofu firme", "protein_per_serving": 17, "serving_label": "100 g"}
+]
