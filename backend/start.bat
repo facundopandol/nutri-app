@@ -15,5 +15,11 @@ if not exist ".venv\Scripts\python.exe" (
   .venv\Scripts\python.exe -m pip install -r requirements.txt -q
 )
 
+if not exist ".env" (
+  copy /Y ".env.example" ".env" >nul
+  .venv\Scripts\python.exe -c "import secrets, pathlib; p=pathlib.Path('.env'); p.write_text(p.read_text(encoding='utf-8').replace('CHANGE_ME_GENERATE_A_LONG_RANDOM_SECRET', secrets.token_urlsafe(48)), encoding='utf-8')"
+  echo Se creo backend\.env con un SECRET_KEY nuevo. No lo subas a GitHub.
+)
+
 echo Iniciando backend en http://localhost:8000
 .venv\Scripts\uvicorn.exe app.main:app --reload

@@ -4,14 +4,28 @@ __pycache__/
 *.egg-info/
 .venv/
 venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Env (keep templates)
 .env
+.env.*
+!.env.example
 
 # Database
 *.db
+*.sqlite
+*.sqlite3
 
 # Node
 node_modules/
 dist/
+
+# Logs
+*.log
 
 # IDE
 .vscode/
@@ -20,3 +34,4 @@ dist/
 # OS
 .DS_Store
 Thumbs.db
+desktop.ini

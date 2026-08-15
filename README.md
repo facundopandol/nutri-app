@@ -8,6 +8,13 @@ Aplicación web para registrar proteína diaria y recibir sugerencias de aliment
 - **Backend:** FastAPI (Python 3.13)
 - **Base de datos:** SQLite
 
+## Variables de entorno
+
+Están en `backend/.env` (no se sube a Git). Copiá `backend/.env.example` o usá `start.bat`, que crea `.env` con un `SECRET_KEY` nuevo si no existe.
+
+- `SECRET_KEY` — obligatorio (JWT).
+- `USDA_API_KEY` — opcional (por defecto `DEMO_KEY`).
+
 ## Endpoints
 
 | Método | Ruta | Descripción |
